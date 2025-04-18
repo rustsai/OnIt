@@ -2,7 +2,7 @@
 This repository provides code for solving PF with Graph Neural Networks. In particular, the code can be used to reproduce the experimental results presented in the paper [Power Flow Balancing with Decentralized Graph Neural Networks](https://arxiv.org/abs/2111.02169).
 
 ---
-# csharp_coursework
+# OnIt
 
 The code is based on Python 3.9.7, TensorFlow 2.5.0, and [Spektral]() 1.0.6. 
 
